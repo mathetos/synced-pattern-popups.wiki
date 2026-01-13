@@ -1,8 +1,6 @@
 [Synced Pattern Popups](https://wordpress.org/plugins/synced-pattern-popups) helps you create popups using the WordPress editor you already know, not yet another builder.
 
-Popups don’t need to be complicated, fragile, or powered by yet another builder. With Synced Pattern Popups, your popup is a synced pattern, and the trigger is a link or a class name. No popup builders, shortcodes, or configuration screens to manage.
-
-In this guide, you’ll create a popup, connect it to a trigger, and see it working on the frontend. Once you’ve done it the first time, the rest falls into place.
+Your popup is simply a synced pattern, and the trigger is a link or class name. No shortcodes, no configuration screens, and nothing extra to manage. In this guide, you’ll create a popup, connect it to a trigger, and see it working on the frontend. Once you’ve done it once, the rest falls into place.
 
 ## What You’ll Need
 * WordPress 5.8 or newer
